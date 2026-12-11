@@ -96,7 +96,7 @@
   <main class="content-wrap">
     <div class="eyebrow">DATA & SECURITY</div>
     <h1>Privacy Policy</h1>
-    <div class="effective-date">Version: 2.1 | Effective Date: November 7, 2026 | Crimson Byte Studios LLC</div>
+    <div class="effective-date">Version: 2.2 | Effective Date: December 11, 2026 | Crimson Byte Studios LLC</div>
 
     <div class="privacy-body">
       <p>Crimson Byte Studios LLC ("Crimson Byte," "we," "us," or "our") respects user privacy and is committed to protecting information associated with users of Blood Floors and its related online services (collectively, the "Service").</p>
@@ -199,11 +199,16 @@
       <p><strong>2.8 Crash, Diagnostic, Performance, and Technical Information</strong><br>
       Blood Floors may process technical, diagnostic, performance, or gameplay information generated while the game is operating, including technical logs, performance data, gameplay stats, error info, diagnostic info, crash-related data, game build info, and device data. This information is used to identify technical problems, improve performance, investigate errors, maintain stability, and improve the Service.</p>
 
-      <p><strong>2.9 Voice Chat</strong><br>
-      Blood Floors includes real-time voice chat with other players in multiplayer sessions. When voice chat is active, live microphone audio may be transmitted to other players in your session. Blood Floors does not intentionally record or store voice-chat audio as part of the Service.</p>
+      <p><strong>2.9 Voice Chat and Temporary Audio Buffering</strong><br>
+      Blood Floors includes real-time voice chat with other players in multiplayer sessions. When voice chat is active, live microphone audio is transmitted to other players in your session. To support player safety moderation and specific in-game monster mechanics, Blood Floors processes short, temporary rolling audio buffers (up to approximately 15 seconds) in volatile device memory while voice chat is active:</p>
+      <ul>
+        <li><strong>Moderation Reporting Buffer:</strong> The Service maintains a rolling 15-second memory buffer of recent session voice audio that continuously overwrites itself and is not permanently saved during normal play. If a player submits a voice-related player report, the most recent 15-second audio clip associated with that report may be transmitted via a secure webhook to Crimson Byte Studios' private moderation channels (such as Discord) solely to review and investigate the report.</li>
+        <li><strong>In-Game Monster Voice Mimicry:</strong> Certain in-game monsters may temporarily capture and replay short snippets of players' in-session voice audio as part of horror gameplay mechanics. This feature is enabled by default and can be turned off at any time using the in-game settings toggle.</li>
+      </ul>
+      <p>Except for short clips transmitted when a player report is submitted, Blood Floors does not persistently record, archive, or store voice-chat audio on its servers, and voice audio is used strictly for live communication, gameplay mechanics, and moderation—never for advertising or external voice-model training.</p>
 
       <p><strong>2.10 Reports and Security Information</strong><br>
-      When you submit a report or when our security or anti-cheat systems generate an alert, we may collect information relating to the event, including account identifiers, display names, session/room information, game build version, report reason, security event type, description of observed behavior, and other info necessary to investigate. Other players may submit reports concerning you, which are retained together with associated identifiers and outcomes.</p>
+      When you submit a report or when our security or anti-cheat systems generate an alert, we may collect information relating to the event, including account identifiers, display names, session/room information, game build version, report reason, recent voice-chat audio clips (up to 15 seconds) when a voice report is triggered, security event type, description of observed behavior, and other info necessary to investigate. Other players may submit reports concerning you, which are retained together with associated identifiers, submitted audio clips, and outcomes.</p>
 
       <p><strong>2.11 Information Stored on Your Device</strong><br>
       Blood Floors may store certain information locally on your device using platform storage, including display name, cosmetic selections, quest/collectible progress, event progress, agreement acceptance info, gameplay settings, and access restriction/security action details. Some locally stored info may be synchronized with backend services when required.</p>
@@ -236,7 +241,8 @@
         <li>Support player safety and moderation systems;</li>
         <li>Comply with Meta platform requirements and applicable laws;</li>
         <li>Respond to lawful requests from authorities;</li>
-        <li>Protect the rights, safety, and property of Crimson Byte Studios, players, and third parties.</li>
+        <li>Protect the rights, safety, and property of Crimson Byte Studios, players, and third parties;</li>
+        <li>Operate in-game voice-mimicry gameplay mechanics and review short voice-chat clips submitted through player reports strictly for safety and moderation purposes.</li>
       </ol>
       <p>Blood Floors does not sell user information to third parties. Blood Floors does not use collected information for unrelated advertising purposes.</p>
 
@@ -260,7 +266,7 @@
       </ul>
       <p>These providers may process information under their own terms and privacy policies.</p>
       <p><strong>5.3 Moderation and Security Alerts</strong><br>
-      Player reports and server-side security alerts may be transmitted to services used by Crimson Byte Studios for moderation and security purposes (such as Discord). Information transmitted may include account identifiers, display names, session/room information, report reason, security event type, game build version, and description of observed behavior.</p>
+      Player reports and server-side security alerts may be transmitted to services used by Crimson Byte Studios for moderation and security purposes (such as Discord). Information transmitted may include account identifiers, display names, session/room information, report reason, short voice-chat audio clips (up to 15 seconds) captured at the time of a player report, security event type, game build version, and description of observed behavior.</p>
       <p><strong>5.4 Legal and Safety Disclosures</strong><br>
       We may disclose information where reasonably necessary to comply with applicable laws, respond to lawful requests from authorities, enforce our Terms of Service, investigate fraud or abuse, protect user safety, or protect the rights/property of Crimson Byte Studios, players, or third parties.</p>
       <p><strong>5.5 Business Transfers</strong><br>
@@ -270,9 +276,10 @@
 
       <h2>6. Voice Chat</h2>
       <p><strong>6.1</strong> Blood Floors provides real-time voice chat between players in multiplayer sessions. Your live microphone audio may be transmitted to other players while you are connected to voice chat.</p>
-      <p><strong>6.2</strong> Blood Floors does not intentionally record, pre-screen, monitor, or store voice-chat audio as part of the Service.</p>
-      <p><strong>6.3</strong> Other players may hear your communications and may submit reports regarding conduct or communications that occur during gameplay. Players are responsible for their own voice communications. Voice-chat abuse may violate the Blood Floors Terms of Service and may result in enforcement action.</p>
-      <p><strong>6.4</strong> Leaving a multiplayer session or disconnecting from voice chat stops transmission of your live microphone audio through the Service.</p>
+      <p><strong>6.2</strong> Blood Floors does not continuously record or permanently archive all voice-chat audio. However, while you are in an active voice session, the game maintains a rolling, self-overwriting memory buffer of up to approximately 15 seconds of recent voice audio for two limited purposes: (a) transmitting the most recent 15-second audio clip to our moderation team (such as via Discord) if a player submits a report, and (b) allowing in-game monsters to temporarily capture and replay short voice snippets during gameplay.</p>
+      <p><strong>6.3</strong> The in-game monster voice-mimicry feature is enabled by default. You may disable monster voice mimicry at any time through the in-game toggle switch; turning off monster voice mimicry disables gameplay voice replay by monsters but does not disable safety reporting buffers while voice chat remains active.</p>
+      <p><strong>6.4</strong> Other players may hear your communications and may submit reports regarding conduct or communications that occur during gameplay, which may include the automated transmission of the preceding 15-second audio clip for moderation review. Players are responsible for their own voice communications. Voice-chat abuse may violate the Blood Floors Terms of Service and may result in enforcement action.</p>
+      <p><strong>6.5</strong> Leaving a multiplayer session, muting your microphone, or disconnecting from voice chat stops new live microphone audio from being transmitted or buffered through the Service.</p>
 
       <h2>7. Cookies, Analytics, Advertising, and Diagnostics</h2>
       <p><strong>7.1 Cookies:</strong> Blood Floors does not use browser cookies as part of the game itself.</p>
@@ -291,7 +298,7 @@
       <h2>9. Data Retention</h2>
       <p><strong>9.1</strong> We retain information for as long as your game account exists and as long as reasonably necessary for the purposes described in this Privacy Policy.</p>
       <p><strong>9.2</strong> Agreement acceptance records may be retained to demonstrate acceptance of a particular Terms of Service or Privacy Policy version. A reasonable history of prior acceptance records may be maintained.</p>
-      <p><strong>9.3</strong> Moderation records, reports, and security records may be retained for longer where reasonably necessary to enforce our Terms of Service, prevent repeat violations, investigate abuse/fraud, protect the Service, or respond to lawful requests.</p>
+      <p><strong>9.3</strong> Moderation records, reports, report-submitted voice clips, and security records may be retained for longer where reasonably necessary to enforce our Terms of Service, prevent repeat violations, investigate abuse/fraud, protect the Service, or respond to lawful requests. Unreported rolling audio buffers overwrite continuously in device memory and are not retained.</p>
       <p><strong>9.4</strong> Information stored locally on your device generally remains until cleared by you or removed through deletion or uninstallation of the application.</p>
       <p><strong>9.5</strong> When information is no longer required, we may delete or de-identify it, except where retention is required or permitted by applicable law, security requirements, fraud prevention, or platform obligations.</p>
       <p><strong>9.6</strong> For broker-based authentication, Meta UserProof values are processed for verification and are not intentionally retained as raw proof in the broker database or application logs. A one-way hash of a proof is assigned a 24-hour expiration for replay prevention; expired records are subject to backend cleanup. Authentication challenge records are short-lived and are assigned an expiration time. Registered device public keys and associated device records may remain while the device is registered, until revoked or deleted, or as otherwise reasonably necessary for account security and fraud prevention.</p>
@@ -303,7 +310,7 @@
       Requests should include your Meta username or applicable account identifier, a brief description of your request, and any info reasonably necessary to verify ownership.</p>
       <p><strong>10.2</strong> Crimson Byte Studios may need to verify your identity or ownership before fulfilling a request. We will respond within the period required by applicable law.</p>
       <p><strong>10.3</strong> Information may not be deleted where retention is reasonably necessary for security, fraud prevention, anti-cheat enforcement, legal compliance, dispute resolution, or Terms of Service enforcement.</p>
-      <p><strong>10.4</strong> Users may change their display name where functionality is available, leave a multiplayer session to stop voice audio transmission, or uninstall the application to remove locally stored data.</p>
+      <p><strong>10.4</strong> Users may change their display name where functionality is available, toggle off in-game monster voice mimicry in settings, mute their microphone or leave a multiplayer session to stop voice audio transmission and buffering, or uninstall the application to remove locally stored data.</p>
 
       <h2>11. Legal Bases for Processing</h2>
       <p>Where applicable data-protection law requires Crimson Byte Studios to identify a legal basis, we rely on:</p>
