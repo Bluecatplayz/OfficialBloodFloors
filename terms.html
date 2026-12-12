@@ -96,7 +96,7 @@
   <main class="content-wrap">
     <div class="eyebrow">LEGAL AGREEMENT</div>
     <h1>Terms of Service</h1>
-    <div class="effective-date">Version: 1.1 | Effective Date: December 11, 2026 | Crimson Byte Studios LLC</div>
+    <div class="effective-date">Version: 1.2 | Effective Date: December 12, 2026 | Crimson Byte Studios LLC</div>
 
     <div class="terms-body">
       <h2>1. Acceptance of These Terms</h2>
@@ -118,7 +118,7 @@
       <p>3.2 The Service includes:</p>
       <ul>
         <li>(a) <strong>Multiplayer networking.</strong> Blood Floors is an online, multiplayer-only experience. You will be matched into or create sessions with other players, including both public sessions and private sessions entered using a room code entered on an in-game computer.</li>
-        <li>(b) <strong>Voice communication.</strong> The Service includes real-time voice chat with other players in your session. Voice chat is transmitted to other players in your session while you are connected, and may be temporarily buffered in short rolling segments (up to approximately 15 seconds) to support report-triggered moderation review and in-game monster voice-mimicry mechanics (enabled by default with an in-game toggle). There is no text chat.</li>
+        <li>(b) <strong>Voice communication.</strong> The Service includes real-time voice chat with other players in your session. Voice chat is transmitted to other players in your session while you are connected. While voice chat is active, voice audio may be temporarily buffered in device memory in a short, self-overwriting rolling segment (about the last 30 seconds) for report-triggered moderation and for in-game monster voice mimicry (the Mimic). Monster voice mimicry is enabled by default and can be turned off at any time with an in-game settings toggle. See Section 13.4 and the Privacy Policy. There is no text chat.</li>
         <li>(c) <strong>Display names.</strong> You choose a display name that is shown to other players.</li>
         <li>(d) <strong>Virtual currency and cosmetics.</strong> The Service includes a virtual currency ("Bits") and cosmetic items (such as hats, face items, body items, and hand-held items) that can be earned or purchased and applied to your in-game character.</li>
         <li>(e) <strong>Leaderboards and stats.</strong> The Service displays leaderboard statistics, including a record of logged-in sessions.</li>
@@ -177,7 +177,7 @@
       <p>7.1 The Service, including the Blood Floors name, logos, branding, game code, game systems, game mechanics, character designs, monster designs, maps, environments, models, textures, artwork, animations, audio, sound effects, music, dialogue, user interface, documentation, and all other original content and materials made available by us in connection with the Service, is owned by Crimson Byte Studios LLC or its licensors and is protected by copyright, trademark, trade dress, trade secret, and other intellectual property laws.</p>
       <p>7.2 Crimson Byte Studios LLC, the Blood Floors name and logo, and related marks are trademarks or trade dress of Crimson Byte Studios LLC. You may not use any of our marks without our prior written permission.</p>
       <p>7.3 The Service may also include content owned by third parties. We do not claim ownership of third-party content that we do not own. Third-party content is provided subject to the license terms of the applicable third-party owner, and those owners retain all rights in their content.</p>
-      <p>7.4 Your own content. To the extent you submit, transmit, or display any content through the Service (including your display name, any name or identifying text you enter, and any voice communications or audio buffered during gameplay), you grant us a worldwide, non-exclusive, royalty-free, sublicensable and transferable license to host, store, buffer, reproduce, modify, adapt, publish, and display or replay that content solely as required to operate (including in-game monster voice-mimicry mechanics), secure, moderate, and improve the Service and to enforce these Terms. You represent that you have all rights necessary to grant this license.</p>
+      <p>7.4 Your own content. To the extent you submit, transmit, or display any content through the Service (including your display name, any name or identifying text you enter, any content you communicate to other players, your voice communications, and voice audio temporarily buffered during gameplay), you grant us a worldwide, non-exclusive, royalty-free, sublicensable and transferable license to host, store, reproduce, modify, adapt, publish, and display that content solely as required to operate (including in-game monster voice mimicry), secure, moderate, and improve the Service and to enforce these Terms. We do not use your voice audio for advertising or to train external AI voice models. You represent that you have all rights necessary to grant this license.</p>
       <p>7.5 Feedback. If you provide suggestions, ideas, or feedback about the Service, we may use them without restriction or obligation to you.</p>
 
       <h2>8. Third-Party Intellectual Property and Fan-Game Disclaimer</h2>
@@ -262,9 +262,14 @@
       <p>13.1 Sessions are shared. Blood Floors places you in sessions with other players. Public sessions may be joined by other players we match you with. Private sessions are entered using a room code that you or another player enters on an in-game computer; room codes are shareable and any player who has a code may join that session while it is open.</p>
       <p>13.2 Other players can see information about you. In a session, other players may see your display name, your equipped cosmetics, your in-session behavior, and identifiers used by the networking system to identify your session participant (including a network user identifier and, in some configurations, your game account identifier). Do not share personal information you do not want others to see.</p>
       <p>13.3 Player actions can affect other players. Within the Service, game events may cause your character to be eliminated, jumpscared, teleported, frozen, respawned, or removed from a session, and your actions may affect other players' sessions. These are gameplay outcomes and are not grounds for a claim against us, except as prohibited by law.</p>
-      <p>13.4 Voice chat. Voice chat transmits your live microphone audio to other players in your session while you are connected. We do not pre-screen voice chat or permanently archive all voice sessions; however, by using voice chat, you acknowledge and consent that (a) the game maintains a rolling 15-second memory buffer that may be transmitted to our moderation channels (such as Discord) if a player submits a report, and (b) in-game monsters may temporarily capture and replay short snippets of your voice during gameplay unless you disable that feature via the in-game toggle (which defaults to ON). You may be removed from a session or the Service for abuse of voice chat.</p>
+      <p>13.4 Voice chat. Voice chat transmits your live microphone audio to other players in your session while you are connected. We do not pre-screen voice chat or permanently archive all voice sessions. By using voice chat, you acknowledge that:</p>
+      <ul>
+        <li>(a) <strong>Rolling moderation buffer.</strong> While voice chat is active, the game keeps a self-overwriting rolling buffer of about the last 30 seconds of voice audio in device memory. It is not permanently saved during normal play. If a player submits a Toxicity or Hate Speech report, the last 30 seconds of voice audio (voice_report.wav) may be sent with the report to our private moderation channel (currently Discord) and reviewed solely to investigate that report. To deliver it, the clip is briefly stored as a temporary file with our game backend (Microsoft Azure PlayFab) and deleted from there once the report has been processed.</li>
+        <li>(b) <strong>Monster voice mimicry.</strong> Certain in-game monsters (the Mimic) may temporarily capture and replay short, distorted snippets of players' voice audio to nearby players in the same session during gameplay. This is ON by default and you can turn it off at any time with the "Mimic Uses My Voice" toggle in the in-game Settings. Turning off monster voice mimicry stops the monster from replaying your voice, but does not disable the safety reporting buffer while voice chat is active.</li>
+      </ul>
+      <p>Voice audio is used only for live voice chat, monster voice mimicry, and report-triggered moderation, and never for advertising or to train external AI voice models. The Privacy Policy explains this in detail. You may be removed from a session or the Service for abuse of voice chat.</p>
       <p>13.5 No text chat. The Service does not provide text chat between players.</p>
-      <p>13.6 In-session tools. The Service provides in-session tools that allow players to mute, report, and remove other players from the session. Use of these tools is subject to these Terms; abuse of these tools (including false reports or mass removal of players) is a violation.</p>
+      <p>13.6 In-session tools. The Service provides in-session tools that allow players to mute, report, and remove other players from the session. Toxicity and Hate Speech reports may include a voice report clip as described in Section 13.4. Use of these tools is subject to these Terms; abuse of these tools (including false reports or mass removal of players) is a violation.</p>
 
       <h2>14. Names, Cosmetics, and User Content Standards</h2>
       <p>14.1 Display names and any other text you provide must comply with Section 11.3. Names may be length-limited and restricted to certain characters, and may be filtered before display.</p>
@@ -307,7 +312,7 @@
       <h2>18. Third-Party Services</h2>
       <p>18.1 The Service relies on third-party services and software, which currently include the platform and device services of Meta (including platform sign-in, entitlement verification, and in-app purchase processing), Microsoft Azure PlayFab (game backend, accounts, data storage, cloud scripting, leaderboards, and economy), Exit Games Photon (multiplayer networking and voice communication), Discord (moderation and security alerting), and the Unity engine and related third-party components.</p>
       <p>18.2 Those third parties have their own terms of service, privacy policies, and practices. We do not control them and are not responsible for them. Your use of those services is subject to their terms and policies. Where a third party's terms govern your relationship with that third party, those terms apply to that relationship.</p>
-      <p>18.3 Outages of third-party services may make the Service unavailable or cause loss of access to features, items, or data. We are not liable for the acts, omissions, or failures of any third-party service providers, including any third-party service used to deliver the Service.</p>
+      <p>18.3 Outages of third-party services may make the Service unavailable or cause loss of access to features, items, or data. We are not liable for the acts, omissions, availability, or practices of any third party, including any third-party service used to deliver the Service.</p>
       <p>18.4 The Service does not display third-party advertising.</p>
 
       <h2>19. Privacy Policy</h2>
@@ -415,15 +420,16 @@
       <p>
         Crimson Byte Studios LLC<br>
         Legal & Support Email: crimsonbytestudios@gmail.com<br>
-        Official Website: <a href="https://bluecatplayz.github.io/blood-floors-site/" target="_blank" rel="noopener">https://bluecatplayz.github.io/blood-floors-site/</a>
+        Official Website: <a href="https://bluecatplayz.github.io/OfficialBloodFloors/" target="_blank" rel="noopener">https://bluecatplayz.github.io/OfficialBloodFloors/</a>
       </p>
       <p>For legal notices, support requests, privacy-related questions, or other inquiries concerning Blood Floors or these Terms, please contact us using the email address above.</p>
 
       <h2>29. Agreement Version History</h2>
       <p>v1.0 - October 2, 2026 - Initial release of the Blood Floors Terms of Service.</p>
-      <p>v1.1 - December 11, 2026 - Updated Sections 3.2(b), 7.4, and 13.4 to disclose 15-second rolling voice-chat moderation buffers and toggleable in-game monster voice-mimicry mechanics.</p>
-      <p><strong>Current version:</strong> v1.1<br>
-      <strong>Current effective date:</strong> December 11, 2026</p>
+      <p>v1.1 - December 11, 2026 - Updated Sections 3.2(b), 7.4, 13.4, and 13.6 to describe the rolling 15-second voice moderation buffer, report-triggered voice clips sent to our moderation channel, and in-game monster voice mimicry (the Mimic).</p>
+      <p>v1.2 - December 12, 2026 - Updated Sections 3.2(b) and 13.4 to extend the rolling voice moderation buffer and report-triggered voice clips from about 15 to about 30 seconds, and to describe the temporary backend storage of report clips during delivery.</p>
+      <p><strong>Current version:</strong> v1.2<br>
+      <strong>Current effective date:</strong> December 12, 2026</p>
     </div>
   </main>
 
